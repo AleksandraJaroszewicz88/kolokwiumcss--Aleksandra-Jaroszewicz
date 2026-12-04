@@ -73,3 +73,53 @@ body {
   padding: 18px 32px;
   border-radius: 4px;
 }
+
+.services {
+  padding: 90px 0;
+}
+
+.section-head {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.section-head h2 {
+  font-size: 36px;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.section-head p {
+  font-size: 16px;
+  font-style: italic;
+  color: #6c757d;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  text-align: center;
+}
+
+.icon-circle {
+  width: 96px;
+  height: 96px;
+  line-height: 96px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background-color: #ffc800;
+  color: #ffffff;
+  font-size: 36px;
+}
+
+.service-box h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.service-box p {
+  color: #6c757d;
+  font-size: 14px;
+  line-height: 1.6;
+}
